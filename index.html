@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Trực & Khánh Wedding</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --gold: #d4af37;
+      --bg: #fffdf7;
+      --text: #333;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      text-align: center;
+    }
+
+    section {
+      padding: 60px 20px;
+    }
+
+    h1, h2 {
+      font-family: 'Playfair Display', serif;
+      color: var(--gold);
+      margin-bottom: 20px;
+    }
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      background: linear-gradient(rgba(255,255,255,0.9), rgba(255,255,255,0.9)),
+        url('https://images.unsplash.com/photo-1529634894861-6a7c27d6b1d1') center/cover;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      letter-spacing: 2px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin-top: 10px;
+    }
+
+    .info-card {
+      max-width: 500px;
+      margin: 0 auto;
+      border: 1px solid var(--gold);
+      border-radius: 16px;
+      padding: 25px;
+      background: #fff;
+    }
+
+    .info-card p {
+      margin: 10px 0;
+      font-size: 16px;
+    }
+
+    .schedule li {
+      list-style: none;
+      margin: 10px 0;
+    }
+
+    iframe {
+      width: 100%;
+      max-width: 600px;
+      height: 300px;
+      border: 0;
+      border-radius: 16px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 14px 30px;
+      background: var(--gold);
+      color: white;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    footer {
+      padding: 40px 20px;
+      font-size: 14px;
+    }
+
+    .music-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: var(--gold);
+      color: white;
+      border: none;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      font-size: 18px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Nhạc nền -->
+  <audio id="music" loop>
+    <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_0b8d8b2c8b.mp3" type="audio/mpeg">
+  </audio>
+  <button class="music-btn" onclick="toggleMusic()">🎵</button>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>TRỰC & KHÁNH</h1>
+    <p>Chúng mình sắp kết hôn 💍</p>
+    <p>Trân trọng kính mời bạn và gia đình<br>
+      đến tham dự lễ thành hôn của chúng mình</p>
+  </section>
+
+  <!-- LỜI MỜI -->
+  <section>
+    <h2>Lời Mời</h2>
+    <p>
+      Hôn nhân là hành trình yêu thương<br>
+      mà chúng mình muốn bắt đầu<br>
+      bằng sự hiện diện của bạn.
+    </p>
+  </section>
+
+  <!-- THÔNG TIN -->
+  <section>
+    <h2>Thông Tin Lễ Cưới</h2>
+    <div class="info-card">
+      <p>📅 <b>Ngày:</b> 01 / 01 / 2026</p>
+      <p>⏰ <b>Thời gian:</b> 17:00</p>
+      <p>📍 <b>Địa điểm:</b> Nhà hàng ABC</p>
+    </div>
+  </section>
+
+  <!-- LỊCH TRÌNH -->
+  <section>
+    <h2>Lịch Trình</h2>
+    <ul class="schedule">
+      <li>16:30 – Đón khách</li>
+      <li>17:00 – Làm lễ</li>
+      <li>18:00 – Tiệc cưới</li>
+    </ul>
+  </section>
+
+  <!-- MAP -->
+  <section>
+    <h2>Bản Đồ Chỉ Đường</h2>
+    <iframe 
+      src="https://www.google.com/maps?q=Nh%C3%A0%20h%C3%A0ng%20ABC&output=embed">
+    </iframe>
+  </section>
+
+  <!-- RSVP -->
+  <section>
+    <h2>Xác Nhận Tham Dự</h2>
+    <a class="btn" href="LINK_GOOGLE_FORM_CUA_BAN" target="_blank">
+      💌 XÁC NHẬN THAM DỰ
+    </a>
+  </section>
+
+  <!-- CẢM ƠN -->
+  <footer>
+    <p>
+      Sự hiện diện của bạn<br>
+      là niềm vinh hạnh và hạnh phúc lớn lao<br>
+      đối với chúng mình ❤️
+    </p>
+  </footer>
+
+  <script>
+    const music = document.getElementById("music");
+    let playing = false;
+
+    function toggleMusic() {
+      if (playing) {
+        music.pause();
+      } else {
+        music.play();
+      }
+      playing = !playing;
+    }
+  </script>
+
+</body>
+</html>
